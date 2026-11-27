@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+paper/figures/
+results/analysis/*
+!results/analysis/*.csv
+!results/analysis/metabench/
+results/raw_response_2026-09-15/
+results/manifests/
+results/*.jsonl

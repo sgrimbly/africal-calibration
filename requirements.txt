@@ -1,0 +1,9 @@
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+datasets>=2.18
+statsmodels>=0.14
+matplotlib>=3.7
+
+# Inference only, on a GPU machine; not needed for the analysis:
+# vllm>=0.6

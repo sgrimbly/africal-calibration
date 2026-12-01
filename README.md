@@ -1,6 +1,6 @@
 # africal-calibration
 
-Code and data for the EACL 2027 Findings paper *Equal Difficulty, Unequal Confidence: LLM Calibration and Abstention in African Languages* (St John Grimbly, University of Cape Town).
+Code and data for the EACL 2027 Findings paper *Equal Difficulty, Unequal Confidence: LLM Calibration and Abstention in African Languages* (St John Grimbly, University of Cape Town). The paper is on arXiv as [2611.39022](https://arxiv.org/abs/2611.39022).
 
 The paper measures how well the confidence of open-weight language models tracks their correctness in 16 African languages and English, on AfriMMLU, AfriXNLI, Uhura ARC-Easy, Belebele and Global-MMLU. It compares each African-language result with English and asks how much of the gap remains when the English questions are matched for difficulty. This repository contains the inference harness, the item-level results for every model, language and question, and the scripts that compute every number and figure in the paper from those results.
 
@@ -91,6 +91,8 @@ The code is released under the MIT licence (see `LICENSE`). The item-level resul
   title     = {Equal Difficulty, Unequal Confidence: {LLM} Calibration and Abstention in {A}frican Languages},
   author    = {Grimbly, St John},
   booktitle = {Findings of the Association for Computational Linguistics: EACL 2027},
-  year      = {2027}
+  year      = {2027},
+  eprint    = {2611.39022},
+  archivePrefix = {arXiv}
 }
 ```
